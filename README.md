@@ -1,31 +1,37 @@
-# Snake Game 🐍
+# 🐍 Two Player Snake Game
 
 ## Overview
-A classic Snake Game built using Java Swing. The player controls a snake that grows longer by eating food while avoiding collisions with the walls and its own body.
+A two-player Snake Game developed in Java Swing where two players compete simultaneously on the same screen. The game includes multiple background themes, high-score tracking, countdown animation, pause functionality, and animated visual effects.
 
 ## Features
-- Smooth snake movement
-- Keyboard controls
-- Food generation
-- Score tracking
-- Game Over screen
-- Restart functionality (if available)
+- 🎮 Two-player gameplay
+- ⌨️ WASD controls for Player 1
+- ⌨️ Arrow key controls for Player 2
+- 💾 High score saving
+- 🌄 Multiple background themes
+- ⏳ 3-second countdown before the game starts
+- ⏸️ Pause and resume support
+- ✨ Animated intro screen and star effects
+- 🏆 Winner announcement based on score and survival time
+- 🔄 Restart option
 
 ## Technologies Used
 - Java
 - Java Swing
 - AWT
+- File I/O
 
 ## How to Run
-1. Clone the repository
-2. Open in IntelliJ IDEA or Eclipse
-3. Run Main.java
+1. Clone the repository.
+2. Open it in VS Code, IntelliJ IDEA, or Eclipse.
+3. Run `TwoPlayerSnake.java`.
 
 ## Future Improvements
-- Difficulty levels
 - Sound effects
-- High score saving
-- Pause/Resume
+- AI opponent mode
+- Online multiplayer
+- Difficulty levels
+- Better animations
 
 ## Author
 Harshith
